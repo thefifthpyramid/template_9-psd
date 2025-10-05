@@ -1,0 +1,39 @@
+// Start sec_team Section
+.sec_team{
+    padding: 91px 0;
+    padding-top: 60px;
+    .card{
+        margin-top: 25px;
+        color:white;
+        border: 1px solid rgb(57 55 55);
+        @extend %main_trans;
+        &:hover{
+            opacity:.4
+        }
+        .card-img-top{
+            height: 200px;
+        }
+        .card-body{
+            color: #acacac;
+            background-color: #404040;
+            padding: 21px 9px 14px 14px;
+            .card-title {
+                font-weight: 400;
+                font-size: 23px;
+                padding: 0px 0px;
+                margin-bottom: 0;
+                color: #e1e1e1;
+            }
+            .main_color{
+                font-weight: 500;
+                font-size: 16px;
+            }
+            .card-text{
+                font-size: 14px;
+                margin: 10px 0;
+                color: #ccc;
+            }
+        }
+    }
+}
+// End sec_team Section

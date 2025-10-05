@@ -1,4 +1,4 @@
-.sec_portfolio .card, .our_things .sec_box, .sec_team .card, .main_nav .navbar-nav .nav-link, .main_nav .bg-light .navbar-brand, .header .navbar-nav .nav-link, .main_btn, .btn_form {
+.sec_team .card, .sec_portfolio .card, .our_things .sec_box, .main_nav .navbar-nav .nav-link, .main_nav .bg-light .navbar-brand, .header .navbar-nav .nav-link, .main_btn, .btn_form {
   transition: all 0.3s ease-in-out;
 }
 
@@ -103,7 +103,7 @@ form .form-control:focus {
 }
 .btn_form:hover {
   border: 1px solid white;
-  background-color: #ffffff00;
+  background-color: rgba(255, 255, 255, 0);
   color: white;
 }
 
@@ -126,7 +126,7 @@ form .form-control:focus {
   background-color: #fff !important;
 }
 .main_nav .bg-light .navbar-brand {
-  color: #999797;
+  color: rgb(153, 151, 151);
   font-weight: 400;
 }
 .main_nav .bg-light .navbar-brand:focus, .main_nav .bg-light .navbar-brand:hover {
@@ -174,6 +174,7 @@ form .form-control:focus {
 }
 .sec_about .sec_box {
   color: white;
+  margin-bottom: 30px;
 }
 .sec_about .sec_box .title_box {
   font-weight: bold;
@@ -194,42 +195,6 @@ form .form-control:focus {
   font-size: 15px;
   padding: 13px 0;
   font-weight: 100;
-}
-
-.sec_team {
-  padding: 91px 0;
-  padding-top: 20px;
-}
-.sec_team .card {
-  color: white;
-  border: 1px solid #393737;
-}
-.sec_team .card:hover {
-  opacity: 0.4;
-}
-.sec_team .card .card-img-top {
-  height: 280px;
-}
-.sec_team .card .card-body {
-  color: #acacac;
-  background-color: #404040;
-  padding: 21px 9px 14px 14px;
-}
-.sec_team .card .card-body .card-title {
-  font-weight: 400;
-  font-size: 23px;
-  padding: 0px 0px;
-  margin-bottom: 0;
-  color: #e1e1e1;
-}
-.sec_team .card .card-body .main_color {
-  font-weight: 500;
-  font-size: 16px;
-}
-.sec_team .card .card-body .card-text {
-  font-size: 14px;
-  margin: 10px 0;
-  color: #ccc;
 }
 
 .our_things {
@@ -369,6 +334,200 @@ form .form-control:focus {
 }
 .sec_contact .social_media .title_box p {
   margin-top: 0px;
+}
+
+.sec_team {
+  padding: 91px 0;
+  padding-top: 60px;
+}
+.sec_team .card {
+  margin-top: 25px;
+  color: white;
+  border: 1px solid rgb(57, 55, 55);
+}
+.sec_team .card:hover {
+  opacity: 0.4;
+}
+.sec_team .card .card-img-top {
+  height: 200px;
+}
+.sec_team .card .card-body {
+  color: #acacac;
+  background-color: #404040;
+  padding: 21px 9px 14px 14px;
+}
+.sec_team .card .card-body .card-title {
+  font-weight: 400;
+  font-size: 23px;
+  padding: 0px 0px;
+  margin-bottom: 0;
+  color: #e1e1e1;
+}
+.sec_team .card .card-body .main_color {
+  font-weight: 500;
+  font-size: 16px;
+}
+.sec_team .card .card-body .card-text {
+  font-size: 14px;
+  margin: 10px 0;
+  color: #ccc;
+}
+
+.profile-page {
+  font-family: "Open Sans", Arial, sans-serif;
+  background: #fafafa;
+  color: #262626;
+  padding: 50px 0;
+  /* Profile Section */
+}
+.profile-page .profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.profile-page .profile .profile-left {
+  flex: 0 0 150px;
+  display: flex;
+  justify-content: center;
+}
+.profile-page .profile .profile-left .profile-image img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+.profile-page .profile .profile-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.profile-page .profile .profile-right .profile-user-settings {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.profile-page .profile .profile-right .profile-user-settings .profile-user-name {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+.profile-page .profile .profile-right .profile-user-settings .btn {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 5px 15px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+.profile-page .profile .profile-right .profile-user-settings .btn:hover {
+  background: #f0f0f0;
+}
+.profile-page .profile .profile-right .profile-stats ul {
+  display: flex;
+  gap: 30px;
+  padding: 0;
+  margin: 10px 0;
+  list-style: none;
+}
+.profile-page .profile .profile-right .profile-stats ul li {
+  font-size: 1.5rem;
+}
+.profile-page .profile .profile-right .profile-bio {
+  font-size: 1.4rem;
+}
+.profile-page .profile {
+  /* Responsive inside profile */
+}
+@media (max-width: 768px) {
+  .profile-page .profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .profile-page .profile .profile-left {
+    flex: none;
+  }
+}
+.profile-page {
+  /* Gallery Section */
+}
+.profile-page .gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+.profile-page .gallery .gallery-item {
+  position: relative;
+  flex: 1 1 calc(33.333% - 20px);
+  max-width: calc(33.333% - 20px);
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.profile-page .gallery .gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.profile-page .gallery .gallery-item:hover img {
+  transform: scale(1.05);
+}
+.profile-page .gallery .gallery-item .gallery-item-info {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.profile-page .gallery .gallery-item .gallery-item-info ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  font-size: 1.3rem;
+}
+.profile-page .gallery .gallery-item:hover .gallery-item-info {
+  opacity: 1;
+}
+@media (max-width: 768px) {
+  .profile-page .gallery .gallery-item {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+  }
+}
+@media (max-width: 500px) {
+  .profile-page .gallery .gallery-item {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+.profile-page {
+  /* Loader */
+}
+.profile-page .loader {
+  width: 40px;
+  height: 40px;
+  border: 5px solid #ccc;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  margin: 30px auto;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .footer {
